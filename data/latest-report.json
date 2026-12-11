@@ -1,141 +1,141 @@
 {
-  "generated_at": "2026-12-10T08:00:20Z",
+  "generated_at": "2026-12-11T08:02:09Z",
   "summary": {
-    "headline": "Sell practical MTD readiness and bookkeeping workflow setup to UK sole traders and landlords.",
-    "best_opportunity": "Productized Making Tax Digital (MTD) readiness and onboarding for sole traders and landlords.",
-    "why_now": "HMRC guidance says MTD for Income Tax applies from 6 April 2026 to qualifying sole traders and landlords with income over £50,000; that deadline has passed, creating an ongoing setup and support need. The signal is regulatory, not proof of local willingness to pay."
+    "headline": "Sell measurable workflow fixes before building a product.",
+    "best_opportunity": "Productized enquiry capture and follow-up automation for a local-service niche.",
+    "why_now": "Paid setup can validate willingness to pay with low capital; current search-engine signal quality was weak, so demand claims are deliberately qualified."
   },
   "top_opportunities": [
     {
-      "name": "MTD readiness and software onboarding service",
-      "description": "Fixed-scope review of current record-keeping, compatible-software setup, digital records migration and quarterly workflow training; avoid giving tax advice or claiming HMRC endorsement.",
-      "why_now": "HMRC live guidance says eligible sole traders and landlords over £50,000 qualifying income must use MTD from 6 April 2026. This is a specific compliance transition, but prospective demand must be validated locally.",
-      "buyer": "Sole traders and landlords required to use MTD, plus small accountancy practices needing overflow client onboarding.",
-      "startup_cost": "£100–£600 for a basic site, demo environment and outreach; exclude software fees paid by customers.",
-      "speed_to_revenue": "Potentially 1–3 weeks through direct outreach and fixed-price pilots; unverified.",
-      "recurring_revenue": "Medium: monthly record-keeping support and quarterly workflow check-ins, subject to customer needs.",
-      "founder_fit": "Strong for a software engineer able to explain integrations and streamline workflows; acquire accounting domain knowledge and partner with an accountant for tax questions.",
+      "name": "Local-service enquiry capture and follow-up automation",
+      "description": "Implement web forms, instant acknowledgement, lead routing and reminders for one quote-led trade.",
+      "why_now": "Demonstrable service, paid setup then maintenance; no strong current market statistic verified this run.",
+      "buyer": "Owner-managed plumbing, electrical or roofing firms.",
+      "startup_cost": "£100–£600, excluding founder time.",
+      "speed_to_revenue": "Potentially 1–3 weeks; unvalidated.",
+      "recurring_revenue": "Monitoring, edits and integration support; test £50–£250/month.",
+      "founder_fit": "Strong technical fit; part-time deliverable.",
       "risks": [
-        "Eligibility and customer readiness vary; some users may already have an accountant or suitable software.",
-        "Do not provide regulated/accountancy or tax advice without appropriate competence; software setup has established competitors."
+        "Crowded market; narrow niche and outcome needed.",
+        "Third-party APIs and customer data/consent."
       ],
       "scores": {
-        "demand": "4/5 — mandated workflow for affected users; actual willingness to pay locally unverified.",
-        "competition": "3/5 — accounting software and accountants already serve this need.",
-        "startup_ease": "4/5 — service can start without building software.",
-        "speed_to_cash": "4/5 — sell a paid setup pilot before developing tools.",
-        "recurring_revenue": "3/5 — support retainer possible but not guaranteed.",
-        "founder_fit": "4/5 — strong technical fit, accounting expertise gap."
+        "demand": "3/5 — plausible, interviews needed",
+        "competition": "3/5",
+        "startup_ease": "5/5",
+        "speed_to_cash": "4/5",
+        "recurring_revenue": "4/5",
+        "founder_fit": "5/5"
       },
-      "verdict": "Best near-term test: start as a narrow service, not a new tax SaaS."
+      "verdict": "Best initial test: presell a workflow before building reusable software."
     },
     {
-      "name": "AI enquiry and booking automation for one local-service niche",
-      "description": "Set up website/WhatsApp enquiry capture, lead qualification, appointment booking and follow-up for a single niche such as trades or clinics.",
-      "why_now": "Operational time savings can be demonstrated directly; no independently verified current adoption statistic was obtained in this run.",
-      "buyer": "Owner-operated trades, clinics or other appointment-led businesses with missed enquiries.",
-      "startup_cost": "£200–£1,000 using existing automation and messaging services.",
-      "speed_to_revenue": "1–4 weeks if sold with a paid pilot; unverified.",
-      "recurring_revenue": "High potential via monitoring, edits and usage support subscription.",
-      "founder_fit": "Strong technical implementation fit.",
+      "name": "AI-assisted admin automation for small firms",
+      "description": "Automate one repeated intake, document or reporting task with human review.",
+      "why_now": "Fixed-scope implementation can earn before SaaS; AI interest is not proof of purchase demand.",
+      "buyer": "Small accountancy, recruitment or consulting firms.",
+      "startup_cost": "£200–£900.",
+      "speed_to_revenue": "2–4 weeks, uncertain.",
+      "recurring_revenue": "Support and monitoring; test £100–£400/month.",
+      "founder_fit": "Strong, if narrowly scoped.",
       "risks": [
-        "Privacy, consent and data-processing responsibilities must be addressed.",
-        "Generic AI automation is crowded; ROI and niche focus are essential."
+        "Sensitive data and accuracy obligations.",
+        "Trust and procurement may slow sales."
       ],
       "scores": {
-        "demand": "3/5 — plausible pain, validate by interviews.",
-        "competition": "2/5 — crowded providers and DIY tools.",
-        "startup_ease": "4/5 — use off-the-shelf integrations.",
-        "speed_to_cash": "4/5 — paid implementation precedes product build.",
-        "recurring_revenue": "4/5 — support retainers possible.",
-        "founder_fit": "5/5 — direct engineering fit."
+        "demand": "3/5 — broad signal only",
+        "competition": "3/5",
+        "startup_ease": "4/5",
+        "speed_to_cash": "3/5",
+        "recurring_revenue": "4/5",
+        "founder_fit": "5/5"
       },
-      "verdict": "Good service alternative if MTD target customers prove difficult to reach."
+      "verdict": "Sell measurable workflow outcomes, not generic AI consulting."
     },
     {
-      "name": "Website care and conversion package for local businesses",
-      "description": "Fixed-price refresh or conversion-focused landing page, analytics, enquiry tracking and monthly maintenance for a narrow local niche.",
-      "why_now": "A tangible deliverable is easy to sell and launch; current local demand was not measured in this run.",
-      "buyer": "Small businesses with outdated websites and measurable inbound enquiries.",
-      "startup_cost": "£100–£700 using hosted site tools and outreach.",
-      "speed_to_revenue": "1–3 weeks with direct prospecting; unverified.",
-      "recurring_revenue": "Medium through hosting, maintenance and conversion reporting.",
-      "founder_fit": "Strong engineering and implementation fit.",
+      "name": "Local business website care and conversion package",
+      "description": "Landing-page improvement, enquiry tracking and monthly maintenance.",
+      "why_now": "Bounded, demonstrable work with potential recurring care plan; local demand unverified.",
+      "buyer": "Local trades and appointment-led independents.",
+      "startup_cost": "£100–£700.",
+      "speed_to_revenue": "1–3 weeks via direct outreach.",
+      "recurring_revenue": "Updates and reporting; test £40–£150/month.",
+      "founder_fit": "High for a web engineer.",
       "risks": [
-        "Competitive low-cost market and client acquisition workload.",
-        "Scope creep and weak results can undermine retainers."
+        "Template and freelancer price competition.",
+        "Scope creep into content and SEO."
       ],
       "scores": {
-        "demand": "3/5 — buyer pain observable but not researched by region.",
-        "competition": "2/5 — many freelancers and agencies.",
-        "startup_ease": "5/5 — no product build required.",
-        "speed_to_cash": "4/5 — upfront project payment possible.",
-        "recurring_revenue": "3/5 — maintenance retainers require clear ongoing value.",
-        "founder_fit": "4/5 — technical fit."
+        "demand": "3/5",
+        "competition": "2/5 — high",
+        "startup_ease": "5/5",
+        "speed_to_cash": "4/5",
+        "recurring_revenue": "3/5",
+        "founder_fit": "4/5"
       },
-      "verdict": "Viable cash-flow service; differentiate by niche and lead outcomes."
+      "verdict": "Viable cash-flow service if tightly scoped."
     },
     {
-      "name": "Lead follow-up and quote-chasing automation for trades",
-      "description": "Connect incoming enquiries to a lightweight CRM, send prompt acknowledgement, schedule reminders and track quote follow-up.",
-      "why_now": "Directly targets revenue leakage with a simple before/after demonstration; current market evidence was not independently verified.",
-      "buyer": "Small trades firms and home-improvement businesses handling enquiries manually.",
-      "startup_cost": "£150–£800 for demo, integrations and prospecting.",
-      "speed_to_revenue": "1–4 weeks with a paid setup pilot; unverified.",
-      "recurring_revenue": "High potential for software and workflow support monthly fee.",
-      "founder_fit": "Strong technical and automation fit.",
+      "name": "Missed-call text-back and booking recovery",
+      "description": "Connect call handling, compliant text-back and follow-up; report recovered enquiries.",
+      "why_now": "Measurable pilot possible with existing tools; first validate missed-call frequency.",
+      "buyer": "Clinics, garages and inbound-call home-service businesses.",
+      "startup_cost": "£150–£800.",
+      "speed_to_revenue": "2–4 weeks, integration-dependent.",
+      "recurring_revenue": "Monthly software, monitoring and optimisation.",
+      "founder_fit": "Good technical fit; support required.",
       "risks": [
-        "Integration failures and message consent/compliance obligations.",
-        "Owners may resist changing established processes; churn if lead volume is low."
+        "Messaging consent and usage costs.",
+        "Integration reliability and attribution disputes."
       ],
       "scores": {
-        "demand": "3/5 — plausible operational pain, validate before building.",
-        "competition": "3/5 — CRMs offer overlapping functions.",
-        "startup_ease": "4/5 — configure existing platforms initially.",
-        "speed_to_cash": "4/5 — setup fee can be charged early.",
-        "recurring_revenue": "4/5 — monthly support possible.",
-        "founder_fit": "5/5 — strong engineering fit."
+        "demand": "3/5 — unverified",
+        "competition": "3/5",
+        "startup_ease": "3/5",
+        "speed_to_cash": "3/5",
+        "recurring_revenue": "4/5",
+        "founder_fit": "4/5"
       },
-      "verdict": "Promising if a narrow trade niche confirms missed follow-ups are costly."
+      "verdict": "Run a limited paid pilot; do not guarantee recovered revenue."
     },
     {
-      "name": "Niche compliance/admin micro-SaaS for small operators",
-      "description": "A tiny workflow tool for recurring evidence, reminders or document collection in one regulated or operational niche; first sell manual concierge delivery.",
-      "why_now": "Recurring admin burden may support subscription software, but no specific under-served niche or demand signal was verified.",
-      "buyer": "A narrowly defined group of small UK operators with repeated compliance/admin tasks.",
-      "startup_cost": "£300–£1,500 for validation and a minimal hosted prototype.",
-      "speed_to_revenue": "Usually slower; pre-sell a concierge pilot before building.",
-      "recurring_revenue": "High potential if the workflow is frequent and costly.",
-      "founder_fit": "Strong build fit, but customer discovery is the key constraint.",
+      "name": "Niche lead-generation landing page",
+      "description": "Build one niche page and sell qualified leads after confirming buyer economics.",
+      "why_now": "Cheap to test, but traffic and ranking make near-term cash uncertain.",
+      "buyer": "Providers in one high-value local service niche.",
+      "startup_cost": "£200–£1,000.",
+      "speed_to_revenue": "Slow and uncertain; secure buyer interest first.",
+      "recurring_revenue": "Monthly lead supply or pay-per-qualified-lead.",
+      "founder_fit": "Good build fit; acquisition experience helpful.",
       "risks": [
-        "Building before finding a painful, budgeted problem.",
-        "Established vertical software, regulatory changes and support burden."
+        "SEO/ad spend may exceed budget or take time.",
+        "Lead quality and acquisition cost."
       ],
       "scores": {
-        "demand": "2/5 — niche demand unverified.",
-        "competition": "3/5 — varies significantly by niche.",
-        "startup_ease": "3/5 — prototype is easy; finding distribution is hard.",
-        "speed_to_cash": "2/5 — slower unless pre-sold.",
-        "recurring_revenue": "4/5 — subscription fit if validated.",
-        "founder_fit": "4/5 — technically suitable."
+        "demand": "3/5 — niche validation needed",
+        "competition": "2/5 — intense",
+        "startup_ease": "4/5",
+        "speed_to_cash": "2/5",
+        "recurring_revenue": "3/5",
+        "founder_fit": "3/5"
       },
-      "verdict": "Do not build yet; require paid pilot evidence first."
+      "verdict": "Do not build until a buyer agrees to test."
     }
   ],
   "best_pick": {
-    "name": "MTD readiness and software onboarding service",
-    "why_it_wins": "It converts a specific HMRC requirement into a bounded service that can be sold before any software is built. The official guide was updated 24 August 2026 and says the rule started 6 April 2026 for qualifying income above £50,000. The need is credible; accessible buyers and willingness to pay remain unproven. Source: https://www.gov.uk/government/collections/making-tax-digital-for-income-tax-for-sole-traders-and-landlords-step-by-step",
+    "name": "Local-service enquiry capture and follow-up automation",
+    "why_it_wins": "Paid validation can precede product work; uses existing tools and can add maintenance only after proving value.",
     "validation_plan": [
-      "Interview 10 affected sole traders/landlords and 3 small accountants; establish current software, onboarding blockers and whether they will pay for setup.",
-      "Offer a fixed-price paid pilot to 3 prospects; proceed only if at least one buys and the process can be delivered safely and repeatably."
+      "Interview 10 owners in one trade about response delays, missed leads and current tools.",
+      "Offer two paid 14-day pilots with baseline and measurable outcome defined."
     ],
-    "first_offer": "£149–£299 fixed-fee MTD software setup and digital-record workflow walkthrough for a simple sole-trader case; exact price is a test, not a market benchmark.",
-    "mvp": "A one-page offer, eligibility pre-check directing users to HMRC, intake form, checklist and human-led onboarding using the customer’s chosen compatible software.",
+    "first_offer": "£300–£600 setup for enquiry capture, acknowledgement and follow-up reminders; optional £75–£150/month monitoring, with scope and tool costs clear.",
+    "mvp": "One form-to-email/CRM workflow with consent-aware acknowledgement, owner notification, follow-up task and basic outcome log.",
     "customer_types": [
-      "Sole traders with qualifying self-employment income over £50,000",
-      "Landlords with qualifying property income over £50,000"
+      "Independent plumbing or electrical firms",
+      "Small roofing or quote-led home-service firms"
     ],
-    "do_today": "Read the HMRC eligibility and software guidance, choose one local customer segment, and send 15 tailored interview requests; do not make tax-compliance guarantees."
+    "do_today": "Pick one trade, list 20 local firms, audit their enquiry path and contact five with a specific workflow-review offer."
   },
   "meta": {
     "audience": "UK-based solo software engineer",
