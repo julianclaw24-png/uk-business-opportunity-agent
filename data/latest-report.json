@@ -1,152 +1,89 @@
 {
-  "generated_at": "2026-12-11T08:02:09Z",
+  "generated_at": "2026-12-12T08:00:00Z",
   "summary": {
-    "headline": "Sell measurable workflow fixes before building a product.",
-    "best_opportunity": "Productized enquiry capture and follow-up automation for a local-service niche.",
-    "why_now": "Paid setup can validate willingness to pay with low capital; current search-engine signal quality was weak, so demand claims are deliberately qualified."
+    "headline": "Start with paid compliance-workflow help; validate the niche before building SaaS.",
+    "best_opportunity": "Hands-on Making Tax Digital readiness and bookkeeping workflow setup for small sole traders and landlords.",
+    "why_now": "HMRC guidance was updated 18 November 2026 and the staged Income Tax rollout is approaching in April 2027 for qualifying sole traders and landlords. The 2025 UK business estimate records 5.7 million private-sector businesses, but local willingness to pay remains unproven."
   },
   "top_opportunities": [
     {
+      "name": "MTD Income Tax readiness and bookkeeping workflow setup",
+      "description": "Help eligible sole traders and landlords assess readiness, select compatible software, organise digital records and configure a simple quarterly workflow; do not offer tax advice unless qualified.",
+      "why_now": "HMRC's live guidance page was modified 18 November 2026 and describes the upcoming staged change. A service can sell setup and support before any bespoke product is built.",
+      "buyer": "Sole traders and landlords approaching Making Tax Digital for Income Tax requirements; referral partners may include bookkeepers.",
+      "startup_cost": "£150–£700, excluding founder time; confirm software partner terms and insurance needs.",
+      "speed_to_revenue": "Potentially 1–3 weeks through a fixed-fee pilot and partner referrals; not yet validated.",
+      "recurring_revenue": "Optional monthly records workflow support and software onboarding; test £30–£100/month, with clear boundaries from regulated tax/accounting advice.",
+      "founder_fit": "Good technical fit for integrations and onboarding; requires careful compliance boundaries and customer discovery.",
+      "risks": ["Eligibility and deadlines vary; inaccurate guidance could harm customers, so use HMRC sources and refer tax questions to qualified professionals.", "Software providers and accountants already serve this market; willingness to pay for independent setup is unverified."],
+      "scores": {"demand": "4/5 — regulatory trigger, but local paid demand unvalidated", "competition": "3/5 — established software and accountant alternatives", "startup_ease": "4/5 — service-led, with compliance boundaries", "speed_to_cash": "4/5 — potential paid onboarding before product build", "recurring_revenue": "3/5 — support possible, retention uncertain", "founder_fit": "4/5 — strong software fit; domain knowledge needed"},
+      "verdict": "Best timely test: partner with a qualified bookkeeper, sell setup rather than tax advice, and confirm conversion before investing in software."
+    },
+    {
       "name": "Local-service enquiry capture and follow-up automation",
       "description": "Implement web forms, instant acknowledgement, lead routing and reminders for one quote-led trade.",
-      "why_now": "Demonstrable service, paid setup then maintenance; no strong current market statistic verified this run.",
+      "why_now": "The UK had 5.7 million private-sector businesses at the start of 2025, a broad addressable base rather than proof of demand for this service.",
       "buyer": "Owner-managed plumbing, electrical or roofing firms.",
       "startup_cost": "£100–£600, excluding founder time.",
-      "speed_to_revenue": "Potentially 1–3 weeks; unvalidated.",
+      "speed_to_revenue": "Potentially 1–3 weeks via direct outreach; unvalidated.",
       "recurring_revenue": "Monitoring, edits and integration support; test £50–£250/month.",
       "founder_fit": "Strong technical fit; part-time deliverable.",
-      "risks": [
-        "Crowded market; narrow niche and outcome needed.",
-        "Third-party APIs and customer data/consent."
-      ],
-      "scores": {
-        "demand": "3/5 — plausible, interviews needed",
-        "competition": "3/5",
-        "startup_ease": "5/5",
-        "speed_to_cash": "4/5",
-        "recurring_revenue": "4/5",
-        "founder_fit": "5/5"
-      },
-      "verdict": "Best initial test: presell a workflow before building reusable software."
+      "risks": ["Crowded market; narrow niche and measurable outcome needed.", "Third-party APIs, privacy and consent require care."],
+      "scores": {"demand": "3/5 — plausible, interviews needed", "competition": "3/5", "startup_ease": "5/5", "speed_to_cash": "4/5", "recurring_revenue": "4/5", "founder_fit": "5/5"},
+      "verdict": "Strong fallback: presell one workflow before building reusable software."
     },
     {
       "name": "AI-assisted admin automation for small firms",
-      "description": "Automate one repeated intake, document or reporting task with human review.",
-      "why_now": "Fixed-scope implementation can earn before SaaS; AI interest is not proof of purchase demand.",
-      "buyer": "Small accountancy, recruitment or consulting firms.",
+      "description": "Automate one repetitive intake, document or reporting task with human review and a measured before/after baseline.",
+      "why_now": "A fixed-scope implementation can earn before SaaS, but general AI interest is not evidence of purchase intent.",
+      "buyer": "Small accountancy, recruitment or consulting firms with repetitive admin.",
       "startup_cost": "£200–£900.",
       "speed_to_revenue": "2–4 weeks, uncertain.",
       "recurring_revenue": "Support and monitoring; test £100–£400/month.",
-      "founder_fit": "Strong, if narrowly scoped.",
-      "risks": [
-        "Sensitive data and accuracy obligations.",
-        "Trust and procurement may slow sales."
-      ],
-      "scores": {
-        "demand": "3/5 — broad signal only",
-        "competition": "3/5",
-        "startup_ease": "4/5",
-        "speed_to_cash": "3/5",
-        "recurring_revenue": "4/5",
-        "founder_fit": "5/5"
-      },
-      "verdict": "Sell measurable workflow outcomes, not generic AI consulting."
+      "founder_fit": "Strong if narrowly scoped.",
+      "risks": ["Sensitive data and output accuracy obligations.", "Trust and procurement may slow sales."],
+      "scores": {"demand": "3/5 — broad signal only", "competition": "3/5", "startup_ease": "4/5", "speed_to_cash": "3/5", "recurring_revenue": "4/5", "founder_fit": "5/5"},
+      "verdict": "Sell a measurable workflow outcome, not generic AI consulting."
     },
     {
       "name": "Local business website care and conversion package",
-      "description": "Landing-page improvement, enquiry tracking and monthly maintenance.",
-      "why_now": "Bounded, demonstrable work with potential recurring care plan; local demand unverified.",
+      "description": "Deliver a bounded landing-page improvement, enquiry tracking and monthly technical maintenance plan.",
+      "why_now": "A 5.7 million UK private-business base is broad context only; no current niche-level buying signal was verified.",
       "buyer": "Local trades and appointment-led independents.",
       "startup_cost": "£100–£700.",
-      "speed_to_revenue": "1–3 weeks via direct outreach.",
+      "speed_to_revenue": "Potentially 1–3 weeks via direct outreach.",
       "recurring_revenue": "Updates and reporting; test £40–£150/month.",
       "founder_fit": "High for a web engineer.",
-      "risks": [
-        "Template and freelancer price competition.",
-        "Scope creep into content and SEO."
-      ],
-      "scores": {
-        "demand": "3/5",
-        "competition": "2/5 — high",
-        "startup_ease": "5/5",
-        "speed_to_cash": "4/5",
-        "recurring_revenue": "3/5",
-        "founder_fit": "4/5"
-      },
-      "verdict": "Viable cash-flow service if tightly scoped."
+      "risks": ["Template and freelancer price competition.", "Scope creep into content and SEO."],
+      "scores": {"demand": "3/5 — plausible, unverified locally", "competition": "2/5 — high", "startup_ease": "5/5", "speed_to_cash": "4/5", "recurring_revenue": "3/5", "founder_fit": "4/5"},
+      "verdict": "Viable cash-flow service if tightly scoped and sold on outcomes."
     },
     {
       "name": "Missed-call text-back and booking recovery",
-      "description": "Connect call handling, compliant text-back and follow-up; report recovered enquiries.",
-      "why_now": "Measurable pilot possible with existing tools; first validate missed-call frequency.",
+      "description": "Connect call handling, compliant text-back and follow-up, then report recovered enquiries.",
+      "why_now": "A measurable pilot can use existing tools; no fresh evidence of missed-call frequency or buyer demand was verified.",
       "buyer": "Clinics, garages and inbound-call home-service businesses.",
       "startup_cost": "£150–£800.",
-      "speed_to_revenue": "2–4 weeks, integration-dependent.",
-      "recurring_revenue": "Monthly software, monitoring and optimisation.",
-      "founder_fit": "Good technical fit; support required.",
-      "risks": [
-        "Messaging consent and usage costs.",
-        "Integration reliability and attribution disputes."
-      ],
-      "scores": {
-        "demand": "3/5 — unverified",
-        "competition": "3/5",
-        "startup_ease": "3/5",
-        "speed_to_cash": "3/5",
-        "recurring_revenue": "4/5",
-        "founder_fit": "4/5"
-      },
-      "verdict": "Run a limited paid pilot; do not guarantee recovered revenue."
-    },
-    {
-      "name": "Niche lead-generation landing page",
-      "description": "Build one niche page and sell qualified leads after confirming buyer economics.",
-      "why_now": "Cheap to test, but traffic and ranking make near-term cash uncertain.",
-      "buyer": "Providers in one high-value local service niche.",
-      "startup_cost": "£200–£1,000.",
-      "speed_to_revenue": "Slow and uncertain; secure buyer interest first.",
-      "recurring_revenue": "Monthly lead supply or pay-per-qualified-lead.",
-      "founder_fit": "Good build fit; acquisition experience helpful.",
-      "risks": [
-        "SEO/ad spend may exceed budget or take time.",
-        "Lead quality and acquisition cost."
-      ],
-      "scores": {
-        "demand": "3/5 — niche validation needed",
-        "competition": "2/5 — intense",
-        "startup_ease": "4/5",
-        "speed_to_cash": "2/5",
-        "recurring_revenue": "3/5",
-        "founder_fit": "3/5"
-      },
-      "verdict": "Do not build until a buyer agrees to test."
+      "speed_to_revenue": "Potentially 2–4 weeks after a pilot is agreed.",
+      "recurring_revenue": "Monthly platform and monitoring fee; test £50–£200/month.",
+      "founder_fit": "Good integration fit; sales and messaging compliance matter.",
+      "risks": ["SMS and call data consent/compliance, plus telecom costs.", "Existing booking systems may make the offer redundant."],
+      "scores": {"demand": "3/5 — hypothesis to validate", "competition": "3/5", "startup_ease": "4/5", "speed_to_cash": "3/5", "recurring_revenue": "4/5", "founder_fit": "4/5"},
+      "verdict": "Only proceed after measuring missed-call volume with prospective buyers."
     }
   ],
   "best_pick": {
-    "name": "Local-service enquiry capture and follow-up automation",
-    "why_it_wins": "Paid validation can precede product work; uses existing tools and can add maintenance only after proving value.",
-    "validation_plan": [
-      "Interview 10 owners in one trade about response delays, missed leads and current tools.",
-      "Offer two paid 14-day pilots with baseline and measurable outcome defined."
-    ],
-    "first_offer": "£300–£600 setup for enquiry capture, acknowledgement and follow-up reminders; optional £75–£150/month monitoring, with scope and tool costs clear.",
-    "mvp": "One form-to-email/CRM workflow with consent-aware acknowledgement, owner notification, follow-up task and basic outcome log.",
-    "customer_types": [
-      "Independent plumbing or electrical firms",
-      "Small roofing or quote-led home-service firms"
-    ],
-    "do_today": "Pick one trade, list 20 local firms, audit their enquiry path and contact five with a specific workflow-review offer."
+    "name": "MTD Income Tax readiness and bookkeeping workflow setup",
+    "why_it_wins": "An official policy transition creates a time-bound customer task, and a service can earn revenue without building a speculative product. Evidence establishes the rollout and market scale, not demand for this particular intermediary service; validate with actual buyers and a qualified partner.",
+    "validation_plan": ["Speak to 10 sole traders or landlords likely to be affected and 3 local bookkeepers; ask about current readiness, blockers and whether they would pay for setup.", "Offer a fixed-scope paid pilot to 3 prospects and record conversion, delivery time and support needs before productising."],
+    "first_offer": "A fixed-fee readiness and software-workflow setup session, with written scope, official HMRC references and tax/accounting questions referred to a qualified professional.",
+    "mvp": "A short eligibility-check intake, software comparison checklist, onboarding call and manual setup checklist; no custom SaaS until repeated demand is demonstrated.",
+    "customer_types": ["Sole traders", "Landlords"],
+    "do_today": "Contact three local bookkeepers about a referral/white-label pilot and verify current eligibility and deadlines directly against HMRC guidance before making any customer claims."
   },
   "meta": {
     "audience": "UK-based solo software engineer",
-    "constraints": {
-      "budget_gbp": 2000,
-      "time_model": "part-time",
-      "team_size": "solo_or_duo",
-      "cashflow_priority": "immediate",
-      "recurring_revenue": true,
-      "tech_preferred": true
-    },
+    "constraints": {"budget_gbp": 2000, "time_model": "part-time", "team_size": "solo_or_duo", "cashflow_priority": "immediate", "recurring_revenue": true, "tech_preferred": true},
     "status": "ok"
   }
 }
