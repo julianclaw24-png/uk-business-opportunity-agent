@@ -1,13 +1,152 @@
 {
-  "generated_at": "2026-12-18T08:00:00Z",
-  "summary": {"headline":"Productised AI workflow implementation for UK SMEs leads on fast, low-cost validation.","best_opportunity":"A narrowly scoped AI-assisted admin automation service for one local-business vertical.","why_now":"The UK had 5.7 million private-sector businesses at the start of 2025, including 5.64 million small firms; a large potential customer base, not proof of demand for a specific service."},
+  "generated_at": "2026-12-19T08:00:00Z",
+  "summary": {
+    "headline": "Sell a narrow SME automation pilot before building software; the latest official business-population release supports a large addressable base, not proven niche demand.",
+    "best_opportunity": "Fixed-scope enquiry and quote-follow-up automation for one reachable UK service-business niche.",
+    "why_now": "The latest live GOV.UK business-population release retrieved is dated 2 October 2025 and documents a very large UK business base. No fresh niche-specific purchase signal was established in this run, so validate with paid pilots rather than treating broad market size as demand."
+  },
   "top_opportunities": [
-    {"name":"Vertical AI admin automation","description":"Sell a fixed-scope setup automating one repetitive workflow (enquiry triage, quote follow-up, document extraction) with optional monthly support.","why_now":"Official UK business population estimates show a large SME base. Specific demand and willingness to pay remain unvalidated; sell a paid pilot before building.","buyer":"Owner-managed trades, accountancy, recruitment, or service firms with repetitive admin.","startup_cost":"£100–£600 using existing tools; excludes founder time.","speed_to_revenue":"Potentially 1–3 weeks via direct outreach; not guaranteed.","recurring_revenue":"Monthly monitoring and support if ongoing value is proven.","founder_fit":"Strong for a solo software engineer skilled in integrations.","risks":["SMEs may not trust automation with customer data or critical processes.","Bespoke support can erode margins without strict scope."],"scores":{"demand":"4/5 — large SME base; specific pain unvalidated","competition":"3/5 — crowded generalist market","startup_ease":"4/5 — existing tools suffice","speed_to_cash":"4/5 — sell paid service before product","recurring_revenue":"4/5 — support may retain customers","founder_fit":"5/5 — strong engineering fit"},"verdict":"Best overall: pick one workflow and vertical, sell a paid pilot, productise only after repeated evidence."},
-    {"name":"Missed-enquiry recovery for local firms","description":"Install enquiry capture, rapid acknowledgement, and follow-up; charge setup plus monthly management.","why_now":"A revenue-linked offer is testable, but conversion uplift must be measured, not assumed.","buyer":"Trades, clinics, and appointment businesses receiving after-hours web enquiries.","startup_cost":"£100–£500.","speed_to_revenue":"Potentially 1–3 weeks with direct sales.","recurring_revenue":"Monthly monitoring and optimisation; do not promise lead volume.","founder_fit":"Strong; web, integration, and analytics skills apply.","risks":["Established CRM and lead-management competition.","Privacy, consent, and channel rules require care."],"scores":{"demand":"3/5 — plausible; verify niche pain","competition":"3/5 — existing providers","startup_ease":"4/5 — narrow MVP","speed_to_cash":"4/5 — sell setup first","recurring_revenue":"4/5 — management retainer possible","founder_fit":"5/5 — strong technical fit"},"verdict":"Good alternative where owners can quantify missed bookings."},
-    {"name":"SME website care and conversion retainer","description":"Fixed monthly website maintenance, uptime/security checks, backups, and scoped conversion improvements.","why_now":"Recurring operational work can be sold without building SaaS; local demand must be prospected.","buyer":"Small firms with business-critical websites and no in-house developer.","startup_cost":"£100–£400 for tools; client hosting separate.","speed_to_revenue":"Potentially 1–4 weeks through direct audits.","recurring_revenue":"Monthly care plans with explicit scope.","founder_fit":"High for a web-capable engineer; beware support burden.","risks":["Crowded price-competitive market.","Legacy sites and emergencies can cause unbounded work."],"scores":{"demand":"3/5 — broad need, no live demand estimate","competition":"2/5 — crowded","startup_ease":"5/5 — low technical barrier","speed_to_cash":"4/5 — immediate service offer","recurring_revenue":"4/5 — monthly plan fits","founder_fit":"4/5 — good technical fit"},"verdict":"Viable service; differentiate with defined response times and measurable improvements."},
-    {"name":"Niche compliance evidence workflow setup","description":"Organise recurring evidence, reminders, and document collection with secure existing tools; do not claim legal advice or certification.","why_now":"Evidence admin may recur, but buyer pain and willingness to pay vary by sector and need validation.","buyer":"Small suppliers facing repeated customer, insurer, or sector evidence requests.","startup_cost":"£150–£700.","speed_to_revenue":"Potentially 2–6 weeks; requires trust and discovery.","recurring_revenue":"Monthly workflow administration or support if requests recur.","founder_fit":"Moderate-high technically; sector knowledge and data care matter.","risks":["Implying compliance certification or advice creates liability.","Sensitive documents raise security and privacy obligations."],"scores":{"demand":"3/5 — niche-specific, unvalidated","competition":"3/5 — specialist tools may exist","startup_ease":"3/5 — secure discovery needed","speed_to_cash":"3/5 — trust cycle longer","recurring_revenue":"4/5 — recurring workflow potential","founder_fit":"3/5 — domain knowledge gap"},"verdict":"Explore only after confirming a repeated costly workflow and limiting scope."},
-    {"name":"Service-first micro-SaaS","description":"Turn a repeated workflow from paid service work into a small subscription product for one buyer type.","why_now":"Service delivery can reveal requirements before product investment; no evidence validates a specific SaaS niche today.","buyer":"A defined group of small firms sharing a costly workaround.","startup_cost":"£200–£1,000 for a prototype; acquisition and founder time extra.","speed_to_revenue":"Typically slower: 4–12+ weeks, no guarantee.","recurring_revenue":"Subscription potential conditional on retention.","founder_fit":"High technically; distribution is the main challenge.","risks":["Building before committed design partners wastes time.","Competition and churn can undermine economics."],"scores":{"demand":"2/5 — no niche validated","competition":"3/5 — varies by niche","startup_ease":"3/5 — distribution remains difficult","speed_to_cash":"2/5 — slower than services","recurring_revenue":"5/5 — subscription potential, not guaranteed","founder_fit":"4/5 — technical strength, sales risk"},"verdict":"Do not build speculatively; require paying service customers or committed design partners."}
+    {
+      "name": "Vertical enquiry and quote-follow-up automation",
+      "description": "Set up enquiry capture, acknowledgement, qualification and quote reminders for one service niche; charge for implementation and optional monthly monitoring.",
+      "why_now": "GOV.UK's 2025 business-population release confirms a broad potential SME customer base. This run found no reliable live evidence proving demand in a particular niche; a paid pilot is the fastest test.",
+      "buyer": "Owner-managed trades or other local service firms that receive web enquiries and prepare quotes.",
+      "startup_cost": "About £100–£600 using existing automation and hosting tools; excludes founder time and client-specific subscriptions.",
+      "speed_to_revenue": "Potentially 1–3 weeks through direct prospecting and a paid pilot; not guaranteed.",
+      "recurring_revenue": "Monthly monitoring, workflow maintenance and measured improvements, if customers value continuing support.",
+      "founder_fit": "High: integrates engineering skills and can be delivered part-time with tightly bounded scope.",
+      "risks": [
+        "A large business population does not establish niche pain, budget or willingness to switch.",
+        "Customer-data handling, channel rules and bespoke support can add risk and consume margin."
+      ],
+      "scores": {
+        "demand": "3/5 — broad potential market only; niche demand unverified",
+        "competition": "3/5 — CRM and automation alternatives are established",
+        "startup_ease": "4/5 — can start with existing tools and manual delivery",
+        "speed_to_cash": "4/5 — sell implementation before building a product",
+        "recurring_revenue": "4/5 — support retainer possible, retention unproven",
+        "founder_fit": "5/5 — strong technical fit"
+      },
+      "verdict": "Best first test: sell a measurable, one-workflow pilot to a reachable niche; do not build reusable SaaS until repeated paid demand is visible."
+    },
+    {
+      "name": "Missed-enquiry recovery for appointment businesses",
+      "description": "Install prompt acknowledgement and consent-aware follow-up for inbound enquiries, with simple reporting on response and booking outcomes.",
+      "why_now": "A revenue-adjacent service is straightforward to test without speculative product development; no current niche conversion evidence was verified in this run.",
+      "buyer": "Independent clinics, repair services or appointment businesses with inbound web enquiries.",
+      "startup_cost": "About £100–£500, depending on messaging and CRM tools.",
+      "speed_to_revenue": "Potentially 1–3 weeks with direct outreach and a paid setup; not guaranteed.",
+      "recurring_revenue": "Monthly monitoring and optimisation if the customer sees continued value.",
+      "founder_fit": "High: web integrations, workflow automation and outcome measurement are engineering-led.",
+      "risks": [
+        "Existing CRMs and lead-management vendors compete for the same workflow.",
+        "Privacy, consent, and messaging-channel rules need to be designed into delivery."
+      ],
+      "scores": {
+        "demand": "3/5 — plausible operational pain, not verified by current buyer data",
+        "competition": "3/5 — established software alternatives",
+        "startup_ease": "4/5 — small initial implementation",
+        "speed_to_cash": "4/5 — service setup can be sold first",
+        "recurring_revenue": "4/5 — management retainer possible",
+        "founder_fit": "5/5 — strong technical fit"
+      },
+      "verdict": "Prioritise only where a buyer can show enquiry volume and agree a measurable baseline; do not promise extra bookings."
+    },
+    {
+      "name": "SME website care and conversion retainer",
+      "description": "Provide scoped updates, backups, uptime checks and small conversion improvements for business-critical websites.",
+      "why_now": "A recurring, service-first offer avoids waiting for SaaS adoption; this run did not verify current local willingness to pay or pricing benchmarks.",
+      "buyer": "Small firms without an in-house web developer and with a website tied to enquiries or sales.",
+      "startup_cost": "About £100–£400 for tools; client hosting and paid add-ons separate.",
+      "speed_to_revenue": "Potentially 1–4 weeks after targeted site audits and outreach; not guaranteed.",
+      "recurring_revenue": "Monthly care plans with explicit included work and response boundaries.",
+      "founder_fit": "High for a web-capable engineer, provided client support is constrained.",
+      "risks": [
+        "Crowded and price-competitive market with low-cost alternatives.",
+        "Legacy sites and urgent fixes can create unplanned work and liability."
+      ],
+      "scores": {
+        "demand": "3/5 — broad operational need, local demand unverified",
+        "competition": "2/5 — crowded category",
+        "startup_ease": "5/5 — minimal product build required",
+        "speed_to_cash": "4/5 — audits can lead to paid remediation",
+        "recurring_revenue": "4/5 — care plan lends itself to monthly billing",
+        "founder_fit": "4/5 — good technical fit"
+      },
+      "verdict": "Viable for fast service cash if differentiated by a clear scope, defined response times and a reachable customer niche."
+    },
+    {
+      "name": "Recurring document and evidence workflow setup",
+      "description": "Configure secure collection, reminders and versioned evidence folders for a repeated supplier or customer-document process, using existing platforms.",
+      "why_now": "Repeat admin workflows can support service revenue, but no current evidence of a specific sector's unmet need was established.",
+      "buyer": "Small suppliers repeatedly asked for similar operational, insurance or customer onboarding documents.",
+      "startup_cost": "About £150–£700, depending on secure tooling and workflow requirements.",
+      "speed_to_revenue": "Potentially 2–6 weeks; trust and discovery may lengthen the sales cycle.",
+      "recurring_revenue": "Monthly workflow administration or maintenance if evidence requests recur.",
+      "founder_fit": "Moderate to high technically; security discipline and sector understanding are important.",
+      "risks": [
+        "Sensitive documents create privacy and security obligations.",
+        "Do not imply legal advice, certification or compliance assurance."
+      ],
+      "scores": {
+        "demand": "2/5 — sector-specific demand not established",
+        "competition": "3/5 — varies by workflow and existing document tools",
+        "startup_ease": "3/5 — requires careful discovery and access controls",
+        "speed_to_cash": "3/5 — trust-building can slow sales",
+        "recurring_revenue": "4/5 — recurring administration possible",
+        "founder_fit": "3/5 — technical fit, but domain knowledge needed"
+      },
+      "verdict": "Pursue only after buyers confirm the same recurring paperwork problem and safe handling boundaries."
+    },
+    {
+      "name": "Service-first micro-SaaS for a validated workflow",
+      "description": "Deliver a repeated niche workflow manually or with existing software, then build the smallest subscription product only after customers pay for the service.",
+      "why_now": "It limits upfront build risk and can convert repeated delivery into recurring software revenue; no specific validated software niche surfaced in this run.",
+      "buyer": "A narrowly defined group of small businesses sharing an expensive, repeated workaround.",
+      "startup_cost": "About £200–£1,000 for a basic prototype; acquisition and founder time are additional.",
+      "speed_to_revenue": "Usually slower than direct services; 4–12+ weeks is only a planning estimate, not a promise.",
+      "recurring_revenue": "Subscription revenue is possible but depends on retention and ongoing customer value.",
+      "founder_fit": "High technically; distribution and customer discovery are the main constraints.",
+      "risks": [
+        "Building before securing paying users or committed design partners wastes time.",
+        "Competition, acquisition cost and churn can make small subscriptions uneconomic."
+      ],
+      "scores": {
+        "demand": "2/5 — no particular niche validated",
+        "competition": "3/5 — varies materially by product category",
+        "startup_ease": "3/5 — prototype is feasible; distribution is not easy",
+        "speed_to_cash": "2/5 — generally slower than implementation services",
+        "recurring_revenue": "5/5 — subscription model potential, not assured",
+        "founder_fit": "4/5 — strong engineering fit, sales remains critical"
+      },
+      "verdict": "Do not build speculatively; use paid service work to discover a repeated problem and secure design partners first."
+    }
   ],
-  "best_pick":{"name":"Vertical AI admin automation","why_it_wins":"Low upfront cost and potential service cash before a product exists, using engineering skills with support-retainer potential. Evidence shows a large SME base, not demand for a specific automation; validate directly.","validation_plan":["Choose a reachable vertical and interview 10 owners about one repetitive task, cost, and existing workaround.","Offer a fixed-scope paid pilot to 3 qualified prospects; proceed only if one accepts and impact can be measured safely."],"first_offer":"Test £300–£750 for a fixed-price workflow audit and one pilot, plus optional £75–£200/month support; these are hypotheses, not market benchmarks.","mvp":"One workflow for one business, human review for consequential outputs, documented fallback, and before/after measurement; use existing tools.","customer_types":["Owner-managed trades handling frequent quote enquiries","Small accountancy or recruitment firms repeating document and follow-up tasks"],"do_today":"Pick the vertical where 10 owners are easiest to reach, write a one-page offer for one task, and start discovery before building."},
-  "meta":{"audience":"UK-based solo software engineer","constraints":{"budget_gbp":2000,"time_model":"part-time","team_size":"solo_or_duo","cashflow_priority":"immediate","recurring_revenue":true,"tech_preferred":true},"status":"ok"}
+  "best_pick": {
+    "name": "Vertical enquiry and quote-follow-up automation",
+    "why_it_wins": "It offers the strongest combination of low startup spend, engineering fit and a plausible path to service revenue before product development. The official broad business-population signal is not proof of niche demand, so paid validation is essential.",
+    "validation_plan": [
+      "Select a reachable service-business niche and speak with 10 owners about enquiry volume, follow-up delays, current tools and the cost of missed or late quotes.",
+      "Offer a fixed-scope paid pilot to three qualified prospects; proceed only if at least one pays and baseline/outcome measurement is agreed."
+    ],
+    "first_offer": "Test a £300–£750 fixed-price audit and one-workflow pilot, with optional £75–£200 monthly monitoring; these are hypotheses, not verified market rates.",
+    "mvp": "One workflow for one customer, using existing tools; include human review for consequential outputs, a documented manual fallback and before/after measurement.",
+    "customer_types": [
+      "Owner-managed trades firms handling recurring quote enquiries",
+      "Small appointment or local service firms handling inbound web leads"
+    ],
+    "do_today": "Choose the niche where 10 owners are easiest to reach, write a one-page offer around one measurable workflow and contact prospects before building."
+  },
+  "meta": {
+    "audience": "UK-based solo software engineer",
+    "constraints": {
+      "budget_gbp": 2000,
+      "time_model": "part-time",
+      "team_size": "solo_or_duo",
+      "cashflow_priority": "immediate",
+      "recurring_revenue": true,
+      "tech_preferred": true
+    },
+    "status": "ok"
+  }
 }
