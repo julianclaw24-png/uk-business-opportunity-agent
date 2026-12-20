@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-19T08:00:00Z",
+  "generated_at": "2026-12-20T08:00:00Z",
   "summary": {
-    "headline": "Sell a narrow SME automation pilot before building software; the latest official business-population release supports a large addressable base, not proven niche demand.",
+    "headline": "Sell a narrowly scoped SME workflow automation pilot before building software; broad official business counts support the addressable base, not niche demand.",
     "best_opportunity": "Fixed-scope enquiry and quote-follow-up automation for one reachable UK service-business niche.",
-    "why_now": "The latest live GOV.UK business-population release retrieved is dated 2 October 2025 and documents a very large UK business base. No fresh niche-specific purchase signal was established in this run, so validate with paid pilots rather than treating broad market size as demand."
+    "why_now": "Live check on 20 December 2026 retrieved the GOV.UK Business population estimates for the UK and regions 2025 release: it reports 5.7 million UK private-sector businesses at the start of 2025, including 5.64 million small businesses (99.18%). This is broad market context, not proof of current buying intent or demand for a specific offer. The UK AI Opportunities Action Plan is also publicly available, but its existence does not establish SMB willingness to pay. DuckDuckGo HTML search was blocked by an anti-bot challenge; no current niche-level demand signal was verified."
   },
   "top_opportunities": [
     {
       "name": "Vertical enquiry and quote-follow-up automation",
-      "description": "Set up enquiry capture, acknowledgement, qualification and quote reminders for one service niche; charge for implementation and optional monthly monitoring.",
-      "why_now": "GOV.UK's 2025 business-population release confirms a broad potential SME customer base. This run found no reliable live evidence proving demand in a particular niche; a paid pilot is the fastest test.",
+      "description": "Set up enquiry capture, acknowledgement, qualification and quote reminders for one service niche; charge for implementation and optional monthly monitoring. (Live context: GOV.UK reports 5.64 million UK small businesses at the start of 2025; that figure does not validate demand for this service.)",
+      "why_now": "Live check on 20 December 2026 retrieved the GOV.UK Business population estimates for the UK and regions 2025 release: it reports 5.7 million UK private-sector businesses at the start of 2025, including 5.64 million small businesses (99.18%). This is broad market context, not proof of current buying intent or demand for a specific offer. The UK AI Opportunities Action Plan is also publicly available, but its existence does not establish SMB willingness to pay. DuckDuckGo HTML search was blocked by an anti-bot challenge; no current niche-level demand signal was verified.",
       "buyer": "Owner-managed trades or other local service firms that receive web enquiries and prepare quotes.",
       "startup_cost": "About £100–£600 using existing automation and hosting tools; excludes founder time and client-specific subscriptions.",
       "speed_to_revenue": "Potentially 1–3 weeks through direct prospecting and a paid pilot; not guaranteed.",
@@ -124,7 +124,7 @@
   ],
   "best_pick": {
     "name": "Vertical enquiry and quote-follow-up automation",
-    "why_it_wins": "It offers the strongest combination of low startup spend, engineering fit and a plausible path to service revenue before product development. The official broad business-population signal is not proof of niche demand, so paid validation is essential.",
+    "why_it_wins": "Best balance of low spend, engineering fit, and potential to invoice for implementation before building software. Live GOV.UK data reports 5.64 million small businesses at the start of 2025, but this broad statistic does not validate niche demand; the search-results endpoint was blocked, so secure a paid pilot before investing further.",
     "validation_plan": [
       "Select a reachable service-business niche and speak with 10 owners about enquiry volume, follow-up delays, current tools and the cost of missed or late quotes.",
       "Offer a fixed-scope paid pilot to three qualified prospects; proceed only if at least one pays and baseline/outcome measurement is agreed."
