@@ -1,17 +1,152 @@
 {
-  "generated_at": "2026-12-28T08:00:16Z",
+  "generated_at": "2026-12-29T08:00:00Z",
   "summary": {
-    "headline": "Sell a tightly scoped SME cyber-hygiene and evidence service; validate locally before building software.",
-    "best_opportunity": "Productized cyber-readiness evidence pack and recurring check-ins for small UK suppliers.",
-    "why_now": "The UK government's 2025 Cyber Security Breaches Survey reports 43% of businesses experienced a breach or attack in the previous 12 months (about 612,000 businesses). That's a concrete pain signal, not proof of willingness to pay; start with a paid, bounded service rather than a compliance-software build."
+    "headline": "Sell narrow, measurable SME automation before building software; the fastest route to cash is a paid pilot with a recurring support layer.",
+    "best_opportunity": "Productized workflow automation for UK microbusinesses, starting with missed-enquiry follow-up and admin handoffs.",
+    "why_now": "The UK has 5.7 million private-sector businesses, including 5.64 million small firms; this is a broad prospect base, not proof of willingness to buy. Validate with paid pilots. The government AI Opportunities Action Plan reinforces policy attention to AI, but does not establish local buyer demand."
   },
   "top_opportunities": [
-    {"name":"SME cyber-hygiene evidence pack","description":"A fixed-scope review of basic controls, an action tracker and an organised evidence folder for small suppliers; add monthly reminders and check-ins. Do not present it as certification, legal advice or a penetration test.","why_now":"GOV.UK's 2025 survey says 43% of UK businesses reported a breach or attack in the last year. It also reports only 11% of micro businesses review immediate suppliers' cyber risks, indicating a possible readiness gap, not guaranteed demand.","buyer":"Small B2B suppliers facing customer security questionnaires; local MSPs or accountants as referral partners.","startup_cost":"£100–£500 for a basic landing page, secure workflow and outreach; exclude insurance or specialist training if needed.","speed_to_revenue":"Potentially 1–3 weeks via a paid pilot; validate buyer urgency first.","recurring_revenue":"Monthly or quarterly evidence refresh, staff reminders and change log; avoid implying continuous security monitoring.","founder_fit":"Strong: software engineer can automate evidence collection and reporting while keeping first delivery manual.","risks":["Liability and trust: stay within competence, define scope, obtain suitable insurance and refer technical remediation to qualified providers.","Survey prevalence does not establish budget or purchase intent; test paid conversion before productising."],"scores":{"demand":"4/5","competition":"3/5","startup_ease":"4/5","speed_to_cash":"4/5","recurring_revenue":"4/5","founder_fit":"4/5"},"verdict":"Best first test: low-cost, service-led and supported by a live UK risk signal, but validate willingness to pay and capability boundaries."},
-    {"name":"Missed-enquiry recovery for one local trade niche","description":"Set up enquiry capture, instant acknowledgement, quote follow-ups and booking reminders for one trade, using the client's existing tools where possible.","why_now":"A direct revenue-leak offer is easy to explain and can be sold without a full SaaS build. No live, niche-specific market-size evidence was verified in this run; demand is a hypothesis to test with local firms.","buyer":"Small roofing, plumbing, electrical or similar firms receiving web and phone enquiries.","startup_cost":"£100–£600 for demo tooling, domain and basic integrations; keep client software subscriptions client-paid.","speed_to_revenue":"Potentially 1–2 weeks if an owner accepts a paid setup pilot.","recurring_revenue":"Monthly workflow support, monitoring and optimisation retainer.","founder_fit":"Strong: API and workflow skills are directly useful; requires straightforward sales and onboarding.","risks":["Crowded CRM/automation market; choose a narrow trade and measurable outcome.","Integrations, consent and unreliable client data can expand support burden."],"scores":{"demand":"3/5","competition":"2/5","startup_ease":"4/5","speed_to_cash":"5/5","recurring_revenue":"4/5","founder_fit":"5/5"},"verdict":"Fastest plausible cash test; sell a result and do not build generic software first."},
-    {"name":"Productized AI admin automation for small professional firms","description":"Automate one repetitive, low-risk workflow such as document intake, meeting summaries or internal knowledge retrieval, with human review and a fixed implementation package.","why_now":"Firms have ongoing admin work, but this run did not verify a current UK-wide adoption or spend statistic. Treat AI interest as insufficient evidence; interview buyers and price a specific workflow.","buyer":"Small accountancy, recruitment or consultancy practices with repeated document-heavy admin.","startup_cost":"£200–£800 for a demo, test accounts and basic hosting; use client-approved tools for production.","speed_to_revenue":"Potentially 2–4 weeks after a scoped discovery and paid pilot.","recurring_revenue":"Hosting, support and periodic workflow improvement retainer.","founder_fit":"Strong technical fit; requires data-handling discipline and domain-specific discovery.","risks":["Sensitive data, model errors and changing vendor terms require safeguards and human review.","Broad AI consulting is crowded and ROI may be hard to prove."],"scores":{"demand":"3/5","competition":"2/5","startup_ease":"3/5","speed_to_cash":"3/5","recurring_revenue":"4/5","founder_fit":"5/5"},"verdict":"Viable only when anchored to one costly workflow and a measurable before/after outcome."},
-    {"name":"Website care and conversion package for local service firms","description":"One-off site refresh plus monthly updates, uptime checks, local landing pages and simple enquiry tracking; avoid competing on bespoke design alone.","why_now":"A website is a familiar, easy-to-understand purchase, but no current local demand data was verified. Use direct conversations to find firms with stale sites or broken enquiry journeys.","buyer":"Independent service businesses whose website is visibly outdated or fails to capture leads.","startup_cost":"£100–£500 using existing hosting and low-cost tools.","speed_to_revenue":"Potentially 1–3 weeks with a fixed-price refresh offer.","recurring_revenue":"Monthly care plan and measured conversion improvements.","founder_fit":"Good technical fit; requires proof of commercial outcomes and client acquisition.","risks":["Highly commoditised market with low-cost alternatives.","Clients may churn if ongoing value is limited to maintenance."],"scores":{"demand":"3/5","competition":"2/5","startup_ease":"5/5","speed_to_cash":"4/5","recurring_revenue":"3/5","founder_fit":"4/5"},"verdict":"A practical fallback if bundled with lead capture and ongoing measurable improvements."},
-    {"name":"Niche B2B quote and renewal reminder micro-tool","description":"A lightweight tool that tracks quote follow-ups or recurring renewals for one overlooked trade niche, initially delivered as a spreadsheet-backed concierge service.","why_now":"Recurring workflow software can retain customers, but no specific unmet UK niche or competitor gap was verified in this research run.","buyer":"Small operators who routinely lose track of outstanding quotes or renewal dates.","startup_cost":"£200–£1,000 for a basic prototype and hosting, assuming the founder builds it.","speed_to_revenue":"Usually slower than services; seek paid design partners before coding beyond a prototype.","recurring_revenue":"Monthly subscription if repeated use and retention are demonstrated.","founder_fit":"Strong build fit, weaker immediate-cash fit until buyer access and willingness to pay are proven.","risks":["Building before validating workflow and distribution can waste the budget.","Incumbent CRMs may already cover the problem adequately."],"scores":{"demand":"2/5","competition":"3/5","startup_ease":"3/5","speed_to_cash":"2/5","recurring_revenue":"5/5","founder_fit":"4/5"},"verdict":"Do not start with code; earn evidence from three paid or committed design partners first."}
+    {
+      "name": "Missed-enquiry and quote follow-up automation",
+      "description": "Set up CRM/email/WhatsApp-compatible lead capture, reminders and quote follow-up for one local-service niche; use existing tools and keep human approval.",
+      "why_now": "A simple revenue-linked offer is easier to explain than generic AI. UK small-business numbers support a large addressable pool, while niche-level demand remains unverified.",
+      "buyer": "Small trades, home-improvement firms and appointment businesses losing enquiries or slow to quote.",
+      "startup_cost": "£100–£600 using existing automation tools, domain and basic hosting; excludes founder time.",
+      "speed_to_revenue": "Potentially 1–3 weeks if founder sells a paid pilot; not guaranteed.",
+      "recurring_revenue": "£100–£400/month for monitoring, tweaks and reporting, plus setup fee.",
+      "founder_fit": "Strong: software and integration skills; direct outreach needed.",
+      "risks": [
+        "Crowded market and low trust in generic AI pitches.",
+        "Customer systems, consent and data handling vary; avoid sensitive data and agree responsibilities."
+      ],
+      "scores": {
+        "demand": "4/5 (plausible pain; validate niche)",
+        "competition": "3/5 (high general competition; niche can differentiate)",
+        "startup_ease": "5/5",
+        "speed_to_cash": "5/5",
+        "recurring_revenue": "4/5",
+        "founder_fit": "5/5"
+      },
+      "verdict": "Best near-term bet: sell an outcome and a bounded pilot, not an AI platform."
+    },
+    {
+      "name": "Managed MTD readiness and bookkeeping workflow setup",
+      "description": "Help sole traders and small landlords map records, configure a compatible digital bookkeeping workflow and automate reminders; partner or refer for regulated tax advice.",
+      "why_now": "Making Tax Digital for Income Tax is a known upcoming operational change. Confirm current eligibility and dates with HMRC before marketing; avoid claiming compliance or giving tax advice.",
+      "buyer": "Sole traders and landlords likely to be in scope, plus small bookkeeping practices needing setup capacity.",
+      "startup_cost": "£100–£700 for training, demo accounts and basic marketing; do not buy client software on their behalf.",
+      "speed_to_revenue": "2–6 weeks; buyer timing and eligibility qualification matter.",
+      "recurring_revenue": "£30–£150/month for workflow support; avoid competing with accountant’s professional services.",
+      "founder_fit": "Good: automation and integrations; domain knowledge and trustworthy referrals required.",
+      "risks": [
+        "Regulations, thresholds and commencement dates can change; verify individual eligibility.",
+        "Seasonal demand and established accountant/software competition."
+      ],
+      "scores": {
+        "demand": "4/5 (policy-driven, exact reachable demand unverified)",
+        "competition": "3/5",
+        "startup_ease": "4/5",
+        "speed_to_cash": "3/5",
+        "recurring_revenue": "4/5",
+        "founder_fit": "4/5"
+      },
+      "verdict": "Promising time-bound service if HMRC scope is checked and a bookkeeping partner validates demand."
+    },
+    {
+      "name": "Website care and conversion service for local SMEs",
+      "description": "Fixed-price landing-page refresh, enquiry tracking, speed/accessibility fixes and monthly maintenance for firms with outdated sites.",
+      "why_now": "A tangible, bounded deliverable can be sold directly to local firms; government business estimates show a large small-business base, not specific website-spend evidence.",
+      "buyer": "Local professional services, trades and independent clinics with weak enquiry journeys.",
+      "startup_cost": "£50–£400 using existing hosting/CMS and outreach.",
+      "speed_to_revenue": "1–3 weeks with direct audits and fixed-scope offers.",
+      "recurring_revenue": "£50–£250/month for hosting coordination, updates and conversion reporting.",
+      "founder_fit": "Strong for a solo engineer; requires sales and clear scope.",
+      "risks": [
+        "Highly commoditized; prospects may defer non-urgent redesigns.",
+        "Scope creep and dependence on third-party CMS/plugins."
+      ],
+      "scores": {
+        "demand": "3/5",
+        "competition": "2/5 (crowded)",
+        "startup_ease": "5/5",
+        "speed_to_cash": "4/5",
+        "recurring_revenue": "3/5",
+        "founder_fit": "5/5"
+      },
+      "verdict": "Reliable fallback offer; differentiate with measurable enquiry tracking and a narrow niche."
+    },
+    {
+      "name": "Automation implementation partner for small accountancy firms",
+      "description": "Productized intake, document-chasing and practice-admin integrations with human review, delivered using the firm’s approved systems.",
+      "why_now": "Small practices face repetitive admin and have client relationships that can provide distribution; no fresh quantified practice-specific signal was verified this run.",
+      "buyer": "Independent accountancy and bookkeeping practices.",
+      "startup_cost": "£200–£900 for sandbox tooling, insurance enquiries and targeted outreach.",
+      "speed_to_revenue": "3–8 weeks; security review and trust can lengthen sales.",
+      "recurring_revenue": "£250–£1,000/month support or per-workflow retainers after a paid discovery.",
+      "founder_fit": "Good: technically strong, but requires credible security and domain discovery.",
+      "risks": [
+        "Client financial data creates elevated privacy/security duties.",
+        "Longer sales cycle and incumbent practice software constraints."
+      ],
+      "scores": {
+        "demand": "3/5 (hypothesis, needs interviews)",
+        "competition": "3/5",
+        "startup_ease": "3/5",
+        "speed_to_cash": "3/5",
+        "recurring_revenue": "4/5",
+        "founder_fit": "4/5"
+      },
+      "verdict": "Worth testing through warm introductions; do not process real client data in an unapproved pilot."
+    },
+    {
+      "name": "Niche lead-generation site for one local high-value service",
+      "description": "Build a tightly scoped local search landing page and qualify enquiries, then sell exclusive leads or a monthly placement to one provider.",
+      "why_now": "Low build cost and clear buyer economics are possible, but search ranking and lead demand take time; no current niche-level evidence was established.",
+      "buyer": "One or more local providers with capacity and trackable customer value.",
+      "startup_cost": "£150–£800 for domain, content, hosting and small test budget.",
+      "speed_to_revenue": "Usually uncertain; 4–12+ weeks and potentially longer without existing audience.",
+      "recurring_revenue": "Per-qualified-lead or monthly exclusive territory fee once proven.",
+      "founder_fit": "Good technically; requires local sales, content and patient testing.",
+      "risks": [
+        "SEO volatility and slow traffic acquisition.",
+        "Lead quality disputes and privacy/consent obligations."
+      ],
+      "scores": {
+        "demand": "3/5 (must validate location and niche)",
+        "competition": "2/5",
+        "startup_ease": "4/5",
+        "speed_to_cash": "2/5",
+        "recurring_revenue": "3/5",
+        "founder_fit": "4/5"
+      },
+      "verdict": "Build only after securing a provider willing to define and pay for a qualified lead."
+    }
   ],
-  "best_pick": {"name":"SME cyber-hygiene evidence pack","why_it_wins":"It pairs a concrete official UK risk signal with a service that can be sold and delivered manually within a small budget. The survey establishes exposure, not commercial demand, so the winning move is to validate a narrowly scoped paid pilot before building.","validation_plan":["Interview 10 small B2B suppliers about recent customer security requests, current evidence and who owns the task; ask for a redacted example rather than sensitive credentials.","Offer a fixed-price, clearly bounded pilot to 3 qualified firms; continue only if at least one pays and delivery fits a half-day or less per customer after setup."],"first_offer":"£250 fixed-price, five-business-day basic cyber-readiness evidence pack for a small supplier: scoped questionnaire, evidence folder, prioritised gaps and 30-minute handover; explicitly not a certification or security test.","mvp":"Secure intake form, manually reviewed checklist, templated evidence register and monthly reminder workflow; no customer portal until repeat demand is demonstrated.","customer_types":["Small suppliers responding to larger customers' security questionnaires","Small professional firms seeking an organised baseline and action tracker"],"do_today":"Contact 10 local B2B suppliers or referral partners with the one-page pilot offer; track replies, objections and paid commitments before buying tools or writing product code."},
-  "meta":{"audience":"UK-based solo software engineer","constraints":{"budget_gbp":2000,"time_model":"part-time","team_size":"solo_or_duo","cashflow_priority":"immediate","recurring_revenue":true,"tech_preferred":true},"status":"ok"}
+  "best_pick": {
+    "name": "Missed-enquiry and quote follow-up automation",
+    "why_it_wins": "A narrowly scoped service can be demonstrated against a business outcome, built with low-cost existing tools, and sold before any SaaS development. Recurring support is natural once the workflow is live.",
+    "validation_plan": [
+      "Choose one local-service niche and interview 10 owners about missed enquiries, follow-up time and current tools; do not assume the pain.",
+      "Offer a fixed-price, 14-day pilot to 3 qualified businesses; proceed only if at least one pays and agrees a baseline metric."
+    ],
+    "first_offer": "£250 setup + £149/month for one lead-capture-to-follow-up workflow, capped at one location and agreed volume; pilot pricing is a test, not a market benchmark.",
+    "mvp": "Connect existing enquiry source to a simple CRM/sheet, send owner-approved follow-up reminders, log status and provide a weekly response-time/enquiry report. No autonomous claims or sensitive data.",
+    "customer_types": [
+      "Small home-improvement and trade firms",
+      "Appointment-led local service businesses"
+    ],
+    "do_today": "Make a one-page offer and a list of 20 firms in one niche; contact 10 with a specific question about enquiry follow-up and book discovery calls before building."
+  },
+  "meta": {
+    "audience": "UK-based solo software engineer",
+    "constraints": {
+      "budget_gbp": 2000,
+      "time_model": "part-time",
+      "team_size": "solo_or_duo",
+      "cashflow_priority": "immediate",
+      "recurring_revenue": true,
+      "tech_preferred": true
+    },
+    "status": "ok"
+  }
 }
